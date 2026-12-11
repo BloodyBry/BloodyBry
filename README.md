@@ -72,7 +72,7 @@
 | Project | Description | Tech stack |
 | --- | --- | --- |
 | **GeoAssist** | Geolocation-based maintenance intervention application for clients and technicians. | React, Express, MongoDB, Leaflet |
-| **[Fleet Management API](https://github.com/BloodyBry/gestion-flotte-api)** | REST API for vehicle and fleet management, with JWT authentication and role-based access. | Node.js, Express, MongoDB |
+| **Fleet Management API** | REST API for vehicle and fleet management, with JWT authentication and role-based access. | Node.js, Express, MongoDB |
 | **MaterialDesk** | Equipment management API with access control, validation and automated tests. | Express, MongoDB |
 | **SportConnect Pro** | Web application for managing municipal sports activities. | Node.js, EJS, PostgreSQL |
 | **Click Fast!** | Browser-based reaction game with multiple modes and local records. | JavaScript, HTML, CSS |
